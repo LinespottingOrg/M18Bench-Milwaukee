@@ -1,0 +1,9 @@
+M18 Bench là bàn đo pin độc lập, không chính thức cho pack M18 18V / 5S và các pack sạc khác: Li-Ion, LiFePO4 và NiMH với 3S, 4S, 5S, 6S, 10S và số cell tùy chỉnh.
+
+Lưu danh mục pack đã đặt tên trên điện thoại. Xem cân bằng điện áp cell, độ lệch millivolt, ước lượng sag và điện trở trong, số chu kỳ, nhiệt độ và trạng thái sạc. Mỗi lần đọc nhận điểm pass, watch hoặc fail.
+
+Có pack mẫu. Nhập và xuất nhật ký JSON hoặc CSV khớp lược đồ bản desktop.
+
+Ứng dụng không liên kết với Milwaukee Electric Tool hay bất kỳ nhà sản xuất pin nào.
+
+Quyền riêng tư: https://linespotting.com/privacy-policy/

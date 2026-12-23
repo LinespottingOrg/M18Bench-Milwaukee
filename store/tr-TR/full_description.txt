@@ -1,0 +1,9 @@
+M18 Bench, M18 18V / 5S paketleri ve diğer şarj edilebilir paketler için resmi olmayan bağımsız bir batarya tezgahıdır: Li-Ion, LiFePO4 ve NiMH; 3S, 4S, 5S, 6S, 10S ve özel hücre sayısı.
+
+Telefonda adlı paket envanteri tutun. Hücre gerilimi dengesini, milivolt farkını, sag ve iç direnç tahminini, döngü sayısını, sıcaklığı ve şarj durumunu inceleyin. Her okuma pass, watch veya fail alır.
+
+Örnek paketler dahildir. Masaüstü şemasıyla uyumlu JSON veya CSV tanılama günlüklerini içe ve dışa aktarın.
+
+Bu uygulama Milwaukee Electric Tool veya başka bir batarya üreticisiyle bağlantılı değildir.
+
+Gizlilik: https://linespotting.com/privacy-policy/

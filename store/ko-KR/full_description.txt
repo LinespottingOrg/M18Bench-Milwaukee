@@ -1,0 +1,9 @@
+M18 Bench는 M18 18V / 5S 팩과 Li-Ion, LiFePO4, NiMH의 3S, 4S, 5S, 6S, 10S 및 사용자 지정 셀 수를 위한 비공식 독립 배터리 벤치입니다.
+
+휴대전화에서 이름 붙인 팩 목록을 관리하세요. 셀 전압 균형, 밀리볼트 편차, 새그와 내부저항 추정, 사이클, 온도, 충전 상태를 확인합니다. 각 측정은 pass, watch, fail로 평가됩니다.
+
+샘플 팩이 포함되어 있습니다. 데스크톱 스키마와 맞는 JSON 또는 CSV 진단 로그를 가져오고 내보낼 수 있습니다.
+
+이 앱은 Milwaukee Electric Tool 및 다른 배터리 제조사와 관련이 없습니다.
+
+개인정보 처리방침: https://linespotting.com/privacy-policy/

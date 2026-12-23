@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.M18Bench" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#141212</item>
+        <item name="android:navigationBarColor">#141212</item>
+        <item name="android:windowBackground">#141212</item>
+    </style>
+</resources>

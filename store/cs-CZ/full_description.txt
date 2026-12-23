@@ -1,0 +1,9 @@
+M18 Bench je neoficiální nezávislá akumulátorová stolice pro sady M18 18V / 5S a další dobíjecí sady: Li-Ion, LiFePO4 a NiMH v 3S, 4S, 5S, 6S, 10S a vlastním počtu článků.
+
+Veďte pojmenovaný inventář sad v telefonu. Sledujte vyvážení napětí článků, nerovnováhu v milivoltech, odhad sagu a vnitřního odporu, cykly, teplotu a stav nabití. Každé čtení dostane pass, watch nebo fail.
+
+Ukázkové sady jsou součástí. Importujte a exportujte JSON nebo CSV záznamy kompatibilní se schématem desktopové verze.
+
+Aplikace není spojena se společností Milwaukee Electric Tool ani jiným výrobcem baterií.
+
+Soukromí: https://linespotting.com/privacy-policy/

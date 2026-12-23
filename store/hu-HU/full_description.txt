@@ -1,0 +1,9 @@
+Az M18 Bench nem hivatalos, független akkumulátorpad M18 18V / 5S csomagokhoz és más tölthető csomagokhoz: Li-Ion, LiFePO4 és NiMH 3S, 4S, 5S, 6S, 10S és egyedi cellaszámmal.
+
+Tartson névvel ellátott csomagleltárt a telefonon. Nézze meg a cellafeszültség-egyensúlyt, az eltérést millivoltban, a sag- és belsőellenállás-becslést, a ciklusokat, a hőmérsékletet és a töltöttséget. Minden mérés pass, watch vagy fail értékelést kap.
+
+Mintacsomagok tartoznak hozzá. A asztali sémával egyező JSON vagy CSV naplók importálhatók és exportálhatók.
+
+Az alkalmazás nem áll kapcsolatban a Milwaukee Electric Tool vállalattal vagy más akkumulátorgyártóval.
+
+Adatvédelem: https://linespotting.com/privacy-policy/

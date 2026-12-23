@@ -19,14 +19,16 @@ Sample packs are on the health screen until a pack is connected: Healthy XC 5.0,
 
 The Debug tab names the FT232 variant (R, H, 2232H, 4232H, 2232C, B, BM, FT-X), sets the baud clock, and runs a communication test. On iPhone the test stops at the missing port. On Windows and Android it opens the cable and checks reset, 4800 8N2, the latency timer, modem status, a read-only EEPROM word, and break. Nothing is written to EEPROM.
 
-## iOS and Play
+## Native iOS and Android
 
-Both phone apps are submitted and waiting for review.
+M18 Bench is a separate native mobile app (`app.m18bench`) for M18 packs and other rechargeable batteries. The desktop Vite / Microsoft Store window stays in this repo for the Chrome USB-C workflow.
 
-- **iOS.** App Store review. Bundle id `app.m18bench`, version 1.0.0, LineSpotting AB. Sample packs, battery names, and log import. The phone does not open the USB-C port. Debug says so.
-- **Google Play.** The Android build is in review. Chrome on the phone can open a 3.3 V USB-C serial adapter the same way Windows does.
+- **iOS.** Native SwiftUI project in `ios/M18Bench.xcodeproj`. Bundle id `app.m18bench`, version 1.0.0 (1), iOS 16+, iPhone and iPad. Open `ios/M18Bench.xcodeproj` in Xcode, or `xcodebuild -project ios/M18Bench.xcodeproj -scheme M18Bench -destination 'platform=iOS Simulator,name=iPhone 16' build`.
+- **Android.** Native Kotlin / Jetpack Compose project in `android/`. Application id `app.m18bench`, versionName 1.0.0, versionCode 1, compileSdk 36, targetSdk 36, minSdk 26. From `android/`, run `./gradlew :app:assembleDebug`.
 
-Until review finishes, the bench you can run today is this repo on Windows. Identity for the iOS build is in `PRODUCT.yaml`.
+Both phone apps keep a named pack inventory, cell-balance health scores, sample packs, JSON/CSV log import and export, and a bench-log history. They do not wrap the web UI. Live USB-C serial reads stay on the desktop bench. Store copy is in `docs/store/` and `store/<locale>/`.
+
+Identity for the iOS build is in `PRODUCT.yaml`.
 
 ## Microsoft Store
 

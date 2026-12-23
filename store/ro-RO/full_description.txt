@@ -1,0 +1,9 @@
+M18 Bench este un banc de baterii independent și neoficial pentru pachete M18 18V / 5S și alte pachete reîncărcabile: Li-Ion, LiFePO4 și NiMH în 3S, 4S, 5S, 6S, 10S și număr personalizat de celule.
+
+Păstrați un inventar de pachete denumite pe telefon. Verificați echilibrul tensiunilor, dezechilibrul în milivolți, estimarea de sag și rezistență internă, ciclurile, temperatura și starea de încărcare. Fiecare citire primește pass, watch sau fail.
+
+Sunt incluse pachete exemplu. Importați și exportați jurnale JSON sau CSV compatibile cu schema versiunii desktop.
+
+Aplicația nu este afiliată cu Milwaukee Electric Tool sau cu alt producător de baterii.
+
+Confidențialitate: https://linespotting.com/privacy-policy/

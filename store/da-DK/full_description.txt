@@ -1,0 +1,9 @@
+M18 Bench er en uofficiel, uafhængig batteribænk til M18 18V / 5S-pakker og andre genopladelige pakker: Li-Ion, LiFePO4 og NiMH i 3S, 4S, 5S, 6S, 10S og eget celleantal.
+
+Hold et navngivet pakkeinventar på telefonen. Gennemgå cellespændingsbalance, ubalance i millivolt, sag- og indre modstandsestimat, cyklusser, temperatur og ladetilstand. Hver aflæsning får pass, watch eller fail.
+
+Eksempelpakker er inkluderet. Importér og eksportér JSON- eller CSV-logs, der matcher desktop-skemaet.
+
+Appen er ikke tilknyttet Milwaukee Electric Tool eller andre batteriproducenter.
+
+Privatliv: https://linespotting.com/privacy-policy/

@@ -1,0 +1,73 @@
+name: Mobile CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: mobile-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  native-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reject web wrappers in native targets
+        run: |
+          set -euo pipefail
+          if grep -RInE 'WKWebView|SFSafariViewController|android\.webkit\.WebView|Capacitor|Cordova|react-native|ReactNative|io\.flutter|FlutterActivity|expo-modules' ios android --include='*.swift' --include='*.kt' --include='*.xml' --include='*.plist' --include='*.gradle' --include='*.kts' --include='*.pbxproj'; then
+            echo "Native gate failed: web wrapper or hybrid framework reference found."
+            exit 1
+          fi
+          test -d ios/M18Bench.xcodeproj
+          test -f android/app/src/main/java/app/m18bench/MainActivity.kt
+          echo "Native gate passed."
+
+  ios:
+    runs-on: macos-15-intel
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Select Xcode
+        run: sudo xcode-select -s /Applications/Xcode.app || true
+      - name: Build iOS Simulator
+        run: |
+          xcodebuild -project ios/M18Bench.xcodeproj -scheme M18Bench -destination 'generic/platform=iOS Simulator' -configuration Debug build
+      - name: Test iOS
+        run: |
+          DEVICE=$(xcrun simctl list devices available | awk -F '[()]' '/iPhone/ && /Shutdown|Booted/ {print $2; exit}')
+          xcodebuild -project ios/M18Bench.xcodeproj -scheme M18Bench -destination "platform=iOS Simulator,id=${DEVICE}" -configuration Debug test
+
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Install Android SDK packages
+        run: |
+          SDK="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          SM="$(find "$SDK/cmdline-tools" -type f -name sdkmanager | head -n 1)"
+          if [ -z "$SM" ]; then
+            SM="$(command -v sdkmanager || true)"
+          fi
+          test -n "$SM"
+          yes | "$SM" --sdk_root="$SDK" --licenses >/dev/null || true
+          "$SM" --sdk_root="$SDK" "platforms;android-36" "build-tools;36.0.0" "platform-tools"
+          echo "sdk.dir=$SDK" > android/local.properties
+          echo "ANDROID_HOME=$SDK" >> "$GITHUB_ENV"
+      - name: Unit tests and debug assemble
+        working-directory: android
+        run: |
+          for attempt in 1 2 3; do
+            if ./gradlew :app:testDebugUnitTest :app:assembleDebug --no-daemon; then
+              exit 0
+            fi
+            echo "Gradle attempt ${attempt} failed; retrying after a short wait."
+            sleep $((attempt * 15))
+          done
+          exit 1

@@ -1,0 +1,9 @@
+M18 Bench ist eine inoffizielle, unabhängige Akku-Werkbank für M18 18V / 5S Packs und andere Akkus: Li-Ion, LiFePO4 und NiMH mit 3S, 4S, 5S, 6S, 10S und eigener Zellenzahl.
+
+Führen Sie ein benanntes Pack-Inventar auf dem Telefon. Prüfen Sie Zellspannungen, Ungleichgewicht in Millivolt, Sag- und Innenwiderstandsschätzung, Zyklen, Temperatur und Ladezustand. Jede Messung erhält die Bewertung Pass, Watch oder Fail.
+
+Beispielpacks sind enthalten. JSON- oder CSV-Diagnoseprotokolle im Schema der Desktop-App lassen sich importieren und exportieren.
+
+Diese App ist inoffiziell und steht in keiner Verbindung zu Milwaukee Electric Tool oder anderen Herstellern.
+
+Datenschutz: https://linespotting.com/privacy-policy/
