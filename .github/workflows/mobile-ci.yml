@@ -2,7 +2,7 @@ name: Mobile CI
 
 on:
   push:
-    branches: [main, "cursor/**"]
+    branches: [main]
   pull_request:
 
 concurrency:
@@ -26,7 +26,8 @@ jobs:
           echo "Native gate passed."
 
   ios:
-    runs-on: macos-latest
+    runs-on: macos-14
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - name: Select Xcode
