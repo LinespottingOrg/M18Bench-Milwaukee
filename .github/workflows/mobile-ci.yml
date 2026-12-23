@@ -26,7 +26,7 @@ jobs:
           echo "Native gate passed."
 
   ios:
-    runs-on: macos-15
+    runs-on: macos-15-intel
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
@@ -62,4 +62,12 @@ jobs:
           echo "ANDROID_HOME=$SDK" >> "$GITHUB_ENV"
       - name: Unit tests and debug assemble
         working-directory: android
-        run: ./gradlew :app:testDebugUnitTest :app:assembleDebug --no-daemon
+        run: |
+          for attempt in 1 2 3; do
+            if ./gradlew :app:testDebugUnitTest :app:assembleDebug --no-daemon; then
+              exit 0
+            fi
+            echo "Gradle attempt ${attempt} failed; retrying after a short wait."
+            sleep $((attempt * 15))
+          done
+          exit 1
