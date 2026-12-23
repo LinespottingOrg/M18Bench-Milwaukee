@@ -1,0 +1,9 @@
+M18 Bench 是面向 M18 18V / 5S 电池组以及其他充电电池组的非官方独立检测台，覆盖 Li-Ion、LiFePO4、NiMH，以及 3S、4S、5S、6S、10S 和自定义电芯数量。
+
+可在手机上保存命名电池组清单。查看电芯电压均衡、毫伏级压差、压降与内阻估计、循环次数、温度和充电状态。每次读数给出 pass、watch 或 fail 评分。
+
+内置示例电池组。可导入导出与桌面版模式兼容的 JSON 或 CSV 诊断日志。
+
+本应用与 Milwaukee Electric Tool 及其他电池厂商无关联。
+
+隐私政策：https://linespotting.com/privacy-policy/

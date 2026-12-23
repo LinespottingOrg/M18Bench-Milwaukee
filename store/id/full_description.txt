@@ -1,0 +1,9 @@
+M18 Bench adalah bangku baterai independen dan tidak resmi untuk pak M18 18V / 5S serta pak isi ulang lain: Li-Ion, LiFePO4, dan NiMH pada 3S, 4S, 5S, 6S, 10S, dan jumlah sel kustom.
+
+Simpan inventaris pak bernama di ponsel. Tinjau keseimbangan tegangan sel, selisih milivolt, perkiraan sag dan resistansi internal, siklus, suhu, dan status pengisian. Setiap pembacaan mendapat nilai pass, watch, atau fail.
+
+Pak contoh disertakan. Impor dan ekspor log JSON atau CSV yang cocok dengan skema versi desktop.
+
+Aplikasi ini tidak berafiliasi dengan Milwaukee Electric Tool atau produsen baterai mana pun.
+
+Privasi: https://linespotting.com/privacy-policy/

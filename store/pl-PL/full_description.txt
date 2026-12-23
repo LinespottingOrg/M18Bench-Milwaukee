@@ -1,0 +1,9 @@
+M18 Bench to nieoficjalny, niezależny stół akumulatorowy do pakietów M18 18V / 5S oraz innych pakietów: Li-Ion, LiFePO4 i NiMH w układach 3S, 4S, 5S, 6S, 10S i własnej liczbie ogniw.
+
+Prowadź nazwaną ewidencję pakietów w telefonie. Sprawdzaj balans napięć, nierównowagę w miliwoltach, szacunek sag i rezystancji wewnętrznej, cykle, temperaturę i stan naładowania. Każdy odczyt dostaje wynik pass, watch albo fail.
+
+Dołączono pakiety przykładowe. Importuj i eksportuj dzienniki JSON lub CSV zgodne ze schematem wersji desktopowej.
+
+Aplikacja nie jest powiązana z Milwaukee Electric Tool ani żadnym producentem akumulatorów.
+
+Prywatność: https://linespotting.com/privacy-policy/

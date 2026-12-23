@@ -1,0 +1,9 @@
+M18 Bench is an unofficial independent battery bench for M18 18V / 5S packs and other rechargeable packs, including Li-Ion, LiFePO4, and NiMH in 3S, 4S, 5S, 6S, 10S, and custom cell counts.
+
+Keep a named pack inventory on the phone. Review cell-voltage balance, imbalance in millivolts, sag and internal-resistance estimates, cycle count, temperature, and charge state. Each reading gets a pass, watch, or fail bench score.
+
+Sample packs are included so the app is usable with no cable. Import and export JSON or CSV diagnostic logs that match the desktop M18 Bench schema. Open a discharge or charge bench log and the health history for each pack.
+
+This app is unofficial. It is not affiliated with, endorsed by, or sponsored by Milwaukee Electric Tool or any battery manufacturer. Pack names and logs stay on this device.
+
+Privacy policy: https://linespotting.com/privacy-policy/

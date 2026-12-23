@@ -1,0 +1,9 @@
+M18 Bench is een onofficiële, onafhankelijke accubench voor M18 18V / 5S packs en andere oplaadbare packs: Li-Ion, LiFePO4 en NiMH in 3S, 4S, 5S, 6S, 10S en een eigen celaantal.
+
+Houd een inventaris van genoemde packs op de telefoon. Bekijk celspanningsbalans, onbalans in millivolt, sag- en interne-weerstandsschatting, cycli, temperatuur en laadtoestand. Elke meting krijgt pass, watch of fail.
+
+Voorbeeldpacks zijn inbegrepen. Importeer en exporteer JSON- of CSV-logboeken die overeenkomen met het desktop-schema.
+
+Deze app is niet gelieerd aan Milwaukee Electric Tool of een andere accufabrikant.
+
+Privacy: https://linespotting.com/privacy-policy/

@@ -1,0 +1,9 @@
+M18 Bench on epävirallinen, riippumaton akkuppenkki M18 18V / 5S -pakeille ja muille ladattaville pakeille: Li-Ion, LiFePO4 ja NiMH kokoonpanoissa 3S, 4S, 5S, 6S, 10S sekä omalla kennomäärällä.
+
+Pidä nimetty pakkivarasto puhelimessa. Tarkastele kennojännitteiden tasapainoa, epätasapainoa millivoltteina, sag- ja sisäisen resistanssin arviota, syklejä, lämpötilaa ja varaustilaa. Jokainen lukema saa tuloksen pass, watch tai fail.
+
+Esimerkkipaketit sisältyvät. Tuo ja vie JSON- tai CSV-lokeja, jotka vastaavat työpöytäversiota.
+
+Sovellus ei ole sidoksissa Milwaukee Electric Tooliin eikä muihin akkuvalmistajiin.
+
+Tietosuoja: https://linespotting.com/privacy-policy/

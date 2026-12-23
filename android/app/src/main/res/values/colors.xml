@@ -1,0 +1,5 @@
+<resources>
+    <color name="ic_launcher_background">#141414</color>
+    <color name="bench_bg">#141212</color>
+    <color name="bench_accent">#D7261E</color>
+</resources>
